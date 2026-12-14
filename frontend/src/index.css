@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --forest-green: #166534;
+    --fresh-green: #22C55E;
+    --lime-accent: #A3E635;
+    --bg-canvas: #F8FAF7;
+    --surface-white: #FFFFFF;
+    --text-charcoal: #1F2937;
+    --text-gray: #6B7280;
+  }
+
+  body {
+    font-family: 'Noto Sans Tamil', 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #F8FAF7;
+    color: #1F2937;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.55s ease-out both;
+}
